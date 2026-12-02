@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.28010.2048
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RequestSafety", "RequestSafety\RequestSafety.csproj", "{EDBF4E53-CF63-4C37-B20D-F1E73059DAC4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AutoPage", "..\AutoPage\AutoPage.csproj", "{38202D56-4F51-4840-AF8C-A48915BA1C60}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EDBF4E53-CF63-4C37-B20D-F1E73059DAC4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EDBF4E53-CF63-4C37-B20D-F1E73059DAC4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EDBF4E53-CF63-4C37-B20D-F1E73059DAC4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EDBF4E53-CF63-4C37-B20D-F1E73059DAC4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{38202D56-4F51-4840-AF8C-A48915BA1C60}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{38202D56-4F51-4840-AF8C-A48915BA1C60}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{38202D56-4F51-4840-AF8C-A48915BA1C60}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{38202D56-4F51-4840-AF8C-A48915BA1C60}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0E1263E1-E468-4BB1-9E2A-1843F495909E}
+	EndGlobalSection
+EndGlobal
